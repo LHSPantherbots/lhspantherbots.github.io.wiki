@@ -1,0 +1,3 @@
+This article is largely adapted from [this documentation](https://code.visualstudio.com/docs/sourcecontrol/overview) from Visual Studio Code. This article will delve less into the general nature of Git and source control, focusing instead on practical applications as they relate to the repositories the programming team is working on.
+
+This article is a [stub](https://en.wikipedia.org/wiki/Wikipedia:Stub). You can help by expanding it!
