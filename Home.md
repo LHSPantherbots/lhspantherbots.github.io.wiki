@@ -1,0 +1,15 @@
+# Welcome to the LHS PantherBots wiki!
+
+## What is this wiki?
+
+This is a [wiki](https://en.wikipedia.org/wiki/Wiki) for the [repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories) known as `lhspantherbots.github.io`. More broadly, this is the centrally located documentation for anything that the programming team may need to know from year to year, such as instructions on how to properly use Git and GitHub, the basics of [WPILib](https://wpilib.org/), and other general sub-team information. This is opposed to specific documentation we would need for a specific season, which would include documents outlining the structure of the Robot and its code.
+
+## What is the purpose of this wiki?
+
+Every year, there is a knowledge hurdle that less experienced members of the sub-team have to overcome, and sadly, many members of the sub-team do not effectively overcome this hurdle, leading to only a few students programming the robot at the expense of the educational experience and opportunity of other sub-team members. Not only can this knowledge hurdle be a source of frustration among sub-team members, but it also greatly reduces the efficiency and output of the sub-team, as one or two sub-team members are often responsible for a bulk of the code used on the robot during competition. 
+
+As a sub-team, we will perform better if we can overcome the knowledge gaps between our members, and as individual team members, we will learn much better if we have a method for closing those knowledge gaps. Therefore, we need to be actively searching for ways in which we can bridge what team members do and do not know about robotics programming. Furthermore, the new website (`lhspantherbots.github.io`) and this wiki have been created as a means to bridge that gap. The website can be used as a place for students to interact with GitHub and programming in a non-intimidating fashion, i.e., the robot is not put at risk by the code written. The wiki, both for this repo and every future repo, can be used as a space for students to gain a better understanding of what they are working on, both by reading *and* writing documentation.
+
+## Can I help with the wiki? How do I contribute?
+
+Absolutely! I will like to steal something from this great essay on Wikipedia: (Be Bold)[https://en.wikipedia.org/wiki/Wikipedia:Be_bold]. If you think an addition would be worth wild, add it! If you think one of the sentences in this article sounds dumb, change it! Point being, it is more important (in the context of this wiki and website) that you take the initiative to make it better, rather than waiting for someone else to do it. As for specifics on improving documentation, instructions can be found [[here|How to Write Documentation]]. However, if writing a whole article sounds to daunting, you can still help make this wiki better by [[suggesting the creation of documentation|Requested Articles]]. 
