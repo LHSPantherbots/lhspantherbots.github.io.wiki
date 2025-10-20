@@ -1,5 +1,3 @@
-# Welcome to the LHS PantherBots wiki!
-
 ## What is this wiki?
 
 This is a [wiki](https://en.wikipedia.org/wiki/Wiki) for the [repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories) known as `lhspantherbots.github.io`. More broadly, this is the centrally located documentation for anything that the programming team may need to know from year to year, such as instructions on how to properly use Git and GitHub, the basics of [WPILib](https://wpilib.org/), and other general sub-team information. This is opposed to specific documentation we would need for a specific season, which would include documents outlining the structure of the Robot and its code.
