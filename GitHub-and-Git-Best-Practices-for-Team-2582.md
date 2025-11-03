@@ -1,0 +1,9 @@
+todo: fill the introduction on what best practices are and why they may be different between our team and how other people do things
+
+General principles to be expanded upon later:
+
+1. **Be precise when naming branches**. Name branches based on the changes you plan to implement in that branch. For example, `Controller-mapping-corrections` is a good, precise name that is not likely to get confused with another branch, unlike a branch name like `temp-fix2`.
+
+2. **Commit messages do not need to be detailed or precise, but pull requests should be**. Whenever you make changes to a branch, you are told to leave a commit message. This message can be something that makes sense to you at that moment. However, when it comes time to create a pull request for that branch, you should look over all of the changes and commits that you have made on that branch, and summarize them in the description of the pull request, so that it is clear what changes have actually been implemented and what issue is being resolved.
+
+3. **Do not close an issue until a pull request has been approved**. Generally, issues should be resolved with a pull request, but since a pull request may or may not be approved, do not resolve the specific issue until that issue has been resolved on `main`, because other branches off of `main` will still experience that same issue. Moreover, when closing an issue, please reference the specific pull request number that resolves the issue. This can be done by typing `#{number}` where `{number}` is the number displayed next to the pull request title. Note: Sometimes it is ok to resolve an issue without a pull request, but a reason should be given as to why a pull request is not necessary (e.g., issue is not code-based, issue does not actually exist, etc).
